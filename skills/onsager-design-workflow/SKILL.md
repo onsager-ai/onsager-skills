@@ -33,7 +33,7 @@ Every tool here takes a `workspace_id`. If the user hasn't named one, call `list
 
 ### Step 2 — pick a trigger
 
-The portal MCP server accepts the trigger kinds defined in [`onsager-spine::TriggerKind`](https://github.com/onsager-ai/onsager/blob/main/crates/onsager-spine/src/trigger.rs). The wire form is `{ "kind": "<snake_case_tag>", … }` with the variant's fields alongside.
+The trigger wire form is `{ "kind": "<snake_case_tag>", … }` with the variant's fields alongside.
 
 External (webhook) kinds:
 
@@ -63,7 +63,7 @@ Manual kinds:
 
 ### Step 3 — chain stages
 
-Each stage is a `{ gate_kind, params? }` pair. `gate_kind` is a **kebab-case** string from [`onsager-portal::workflow::GateKind`](https://github.com/onsager-ai/onsager/blob/main/crates/onsager-portal/src/workflow.rs):
+Each stage is a `{ gate_kind, params? }` pair. `gate_kind` uses the **kebab-case** values below.
 
 - `agent-session` — dispatches a stiglab agent session with a prompt. `params: { "prompt": "…" }`.
 - `external-check` — an external pass/fail check (e.g. spec-link validation). `params` defines the check.

@@ -47,7 +47,7 @@ The draft document is the same canonical shape as a real workflow, minus the wor
   - `install_id` — leave as empty string (`""`); the binding step fills it in from the GitHub App install the user picks.
   - `repo_owner`, `repo_name` — also empty strings unless the user named a specific repo in prose. The binding step's repo picker writes these.
   - `label` — the GitHub label the workflow should react to (e.g. `needs-triage`).
-- `stages` — ordered list of `{ id, name, gate_kind, config }` entries. `id` may be a stable string (`"stage-0"`); the dashboard regenerates ids when it canonicalises the document. `gate_kind` is kebab-case from [`onsager-portal::workflow::GateKind`](https://github.com/onsager-ai/onsager/blob/main/crates/onsager-portal/src/workflow.rs):
+- `stages` — ordered list of `{ id, name, gate_kind, config }` entries. `id` may be a stable string (`"stage-0"`); the dashboard regenerates ids when it canonicalises the document. `gate_kind` uses the kebab-case values below.
   - `agent-session` — dispatches an agent session with a prompt. `config: { "prompt": "…" }`.
   - `external-check` — pass/fail check (e.g. spec-link validation).
   - `governance` — synodic governance review.

@@ -12,7 +12,7 @@ allowed_tools:
 
 A run failed, got stuck at a stage, or parked with a reason the user can't decode at a glance. This skill walks the inspection chain — artifact summary → log pointers → stage logs → client-side reasoning → optional cancellation.
 
-**Heads-up:** `propose_remediation` is a v1 **stub**. It does not call an LLM server-side; it returns the failed run's state plus structured log pointers and a fixed `suggested_next_tools` list. The reasoning happens here, in this skill, in the client. The Full version is a follow-up to [ADR 0007](https://github.com/onsager-ai/onsager/blob/main/docs/adr/0007-tools-and-skills-as-the-public-contract.md). Until then, treat the stub's response as a starting point and chain `get_stage_logs` yourself.
+**Heads-up:** `propose_remediation` is a v1 **stub**. It does not call an LLM server-side; it returns the failed run's state plus structured log pointers and a fixed `suggested_next_tools` list. The reasoning happens here, in this skill, in the client. The original tool design is described in [ADR 0007](https://github.com/onsager-ai/onsager-workflow-legacy/blob/ffa875a85200481a100e255d16b3922a12139ceb/docs/adr/0007-tools-and-skills-as-the-public-contract.md). Treat the stub's response as a starting point and chain `get_stage_logs` yourself.
 
 ## When this skill triggers
 

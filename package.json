@@ -1,7 +1,7 @@
 {
   "name": "onsager-skills",
   "version": "0.1.0",
-  "description": "Public skills bundle for Onsager — operating-procedures knowledge paired with the portal MCP server's tool surface (ADR 0007).",
+  "description": "Public skills bundle for the original Onsager workflow MCP server. Requires an MCP server that provides the tools declared by the skills.",
   "license": "MIT",
   "repository": {
     "type": "git",
